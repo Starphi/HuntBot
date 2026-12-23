@@ -23,9 +23,6 @@
 
 # Commands
 
-### /hunt boots
-Provides the next time that Kuudra Loremaster will appear on the Blazing Fortress.
-
 ### /hunt helmet
 Tells a player the amount of coins they need to get the Kuudra Follower Helmet.
 

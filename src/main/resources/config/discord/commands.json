@@ -34,11 +34,6 @@
           }
         ]
       },
-      "boots": {
-        "name": "boots",
-        "description": "Tells you when Kuudra Loremaster will next appear on the Blazing Fortress",
-        "location": "dev.huntbot.commands.hunt.BootsSubcommand"
-      },
       "helmet": {
         "name": "helmet",
         "description": "Tells you the amount to donate to the Kuudra Believer for the Kuudra Follower Helmet",

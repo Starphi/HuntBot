@@ -18,8 +18,6 @@ public class StringConfig {
     private String activityStatus = "";
     private String onCooldown = "";
     private String error = "";
-    private String loremasterWaiting = "";
-    private String loremasterActive = "";
     private String helmetAmount = "";
     private String sailorEmoticon = "";
     private String sailorAdded = "";
