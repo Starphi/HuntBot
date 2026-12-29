@@ -75,5 +75,36 @@
         ]
       }
     }
+  },
+  "manage": {
+    "name": "hunt-manage",
+    "description": "OHD Management Commands",
+    "subcommands": {
+      "participant": {
+        "name": "participant",
+        "description": "Give out a participant role for a given channel and timeframe",
+        "location": "dev.huntbot.commands.manage.ParticipantSubcommand",
+        "options": [
+          {
+            "name": "role",
+            "type": 8,
+            "description": "Participant role to give out",
+            "required": true
+          },
+          {
+            "name": "channel",
+            "type": 7,
+            "description": "Channel to search for participants",
+            "required": true
+          },
+          {
+            "name": "timestamp",
+            "type": 4,
+            "description": "The UNIX timestamp, in seconds, to stop searching for participants at",
+            "required": true
+          }
+        ]
+      }
+    }
   }
 }

@@ -26,5 +26,6 @@
   "manualPingWrongChannel": "This command can only be run in <#%s>!",
   "pingUnlockedStr": "\n## :stopwatch: Locks <t:%d:R>\n-# Try </hunt lfg-ping:1005535778635534397>!",
   "pingLockedStr": "\n## :lock: Locked <t:%d:R>\n-# Try </hunt lfg-ping:1005535778635534397>!",
-  "pingTimestampRegex": "<t:(\\d+):"
+  "pingTimestampRegex": "<t:(\\d+):",
+  "participantStarted": "Job started, finding participants to give <@&%s>. Check logs for more details on progress."
 }

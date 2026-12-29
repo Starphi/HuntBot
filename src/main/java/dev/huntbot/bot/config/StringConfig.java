@@ -43,4 +43,5 @@ public class StringConfig {
     private String pingUnlockedStr = "";
     private String pingLockedStr = "";
     private String pingTimestampRegex = "";
+    private String participantStarted = "";
 }
