@@ -20,7 +20,7 @@ public class ParticipantSubcommand extends Subcommand implements Configured {
 
     @Override
     public void execute() {
-        this.event.deferReply(true).queue(null, e -> ExceptionHandler.deferHandle(this.interaction, this, e));
+        this.event.deferReply().queue(null, e -> ExceptionHandler.deferHandle(this.interaction, this, e));
 
         String roleId = Objects.requireNonNull(this.event.getOption("role")).getAsRole().getId();
         String channelId = Objects.requireNonNull(this.event.getOption("channel")).getAsChannel().getId();
